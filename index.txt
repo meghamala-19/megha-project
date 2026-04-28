@@ -1,0 +1,5 @@
+Q1.What is Java?
+Ans:Java is a programming Language 
+
+Q2.What is String?
+Ans:String is used to store text.
